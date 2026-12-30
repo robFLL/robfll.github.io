@@ -8,6 +8,7 @@
 * [מפת תכנון](https://firstisrael.org.il/files/fll-challenge/99q19SRJo49fcN/fll-challenge-bioglow-wireframe-grid.pdf)
 
 * [מחשבון שיפוט](https://fll-events.firstisrael.org.il/tools/scorer)
+* [מחשבון משימות](https://robfll.github.io/2027/challenge/childPortal/mission-calculator.html)
 * [דף ניקוד](https://firstisrael.org.il/files/fll-challenge/PjLFvNGwDqoISj/hebrew_founders_scoresheet.pdf)
 
 
@@ -19,4 +20,5 @@
 
 ## ערכי ליבה
 * [ערכים](https://robfll.github.io/2027/challenge/core/readme.html)
+* [ממה מורכב הציון?](https://robfll.github.io/2027/challenge/childPortal/images/gradeParts.jpeg)
 * [פרסים](https://firstisrael.org.il/files/fll-challenge/vyL0902zLTIf5O/unearthed-award-list.pdf)
