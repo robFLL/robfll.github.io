@@ -10,6 +10,9 @@ FLL Challenge 2027. Kids save it as a bookmark / home-screen icon on laptops and
 - `readme.md` — the list of links as written by the coach (source of truth for content).
 - `index.html` — the rendered portal. Single self-contained file (inline CSS/JS/SVG, only external
   resource is the Google Font "Rubik").
+- `mission-calculator.html` — "מחשבון משימות", offline BIOGLOW mission scorer made by הפלקונים 1097.
+  Unmodified third-party copy, self-contained (~3MB, inline images); keep their credit. Linked from `index.html`
+  with a relative URL.
 - `CLAUDE.md` — this file.
 
 ## How to update links (the common task)
