@@ -31,6 +31,10 @@ FLL Challenge 2027. Kids save it as a bookmark / home-screen icon on laptops and
 4. Keep `readme.md` and `SECTIONS` in sync — same links, same order.
 5. Commit and push to `main`; GitHub Pages redeploys automatically.
 
+## Hidden link
+The "🧱 בונים" pill in the header of `index.html` links to the team's public Google Drive folder. It is
+deliberately styled like the other pills; keep it out of `SECTIONS` and `readme.md`.
+
 ## Design rules (keep these)
 - **Everything visible is in Hebrew** (titles, tags, nav, footer, meta description) — no English labels
   (e.g. PDF → "מסמך", FLL Challenge → "פירסט לגו ליג צ׳אלנג׳"). `dir="rtl"`. Simple words — readers are 10.
