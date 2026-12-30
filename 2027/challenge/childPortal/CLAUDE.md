@@ -13,6 +13,8 @@ FLL Challenge 2027. Kids save it as a bookmark / home-screen icon on laptops and
 - `mission-calculator.html` — "מחשבון משימות", offline BIOGLOW mission scorer made by הפלקונים 1097.
   Unmodified third-party copy, self-contained (~3MB, inline images); keep their credit. Linked from `index.html`
   with a relative URL.
+- `images/` — pictures linked from the portal (relative URLs). `deploy.sh` copies this folder to the site;
+  images placed elsewhere in the portal are not published. Files must be git-tracked.
 - `CLAUDE.md` — this file.
 
 ## How to update links (the common task)

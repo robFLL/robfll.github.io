@@ -20,4 +20,5 @@
 
 ## ערכי ליבה
 * [ערכים](https://robfll.github.io/2027/challenge/core/readme.html)
+* [ממה מורכב הציון?](https://robfll.github.io/2027/challenge/childPortal/images/gradeParts.jpeg)
 * [פרסים](https://firstisrael.org.il/files/fll-challenge/vyL0902zLTIf5O/unearthed-award-list.pdf)
